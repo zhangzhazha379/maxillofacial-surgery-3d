@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.ply binary
+*.npy binary
+*.obj text eol=lf

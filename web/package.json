@@ -1,0 +1,15 @@
+{
+  "name": "skull3d-orthognathic-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "正颌/轮廓手术 3D 交互演示（单文件 HTML）",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs --dev"
+  },
+  "dependencies": {
+    "esbuild": "^0.24.0",
+    "fflate": "^0.8.2",
+    "three": "^0.170.0"
+  }
+}

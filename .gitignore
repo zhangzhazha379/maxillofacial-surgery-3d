@@ -1,0 +1,10 @@
+# dependencies / build output
+web/node_modules/
+dist/
+__pycache__/
+*.pyc
+# private trial settings (watermark text, contact) - copy demo.config.example.json to demo.config.json
+web/demo.config.json
+# local logs
+*.log
+data/ao/bake_log.txt
